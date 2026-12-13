@@ -14,12 +14,6 @@
   <img alt="Full-stack" src="https://img.shields.io/badge/Full--Stack-5E81AC?style=for-the-badge&logo=react&logoColor=ECEFF4"/> <img alt="AI Engineering" src="https://img.shields.io/badge/AI_Engineering-3B4252?style=for-the-badge&logo=python&logoColor=88C0D0"/> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-4C566A?style=for-the-badge&logo=springboot&logoColor=A3BE8C"/>
 </div>
 
-AI & Full-Stack Developer with a Bachelor's degree in Computer Science (Software Engineering), currently pursuing an Engineering program at ISSAT Sousse.
-
-- Building secure full-stack applications with Java, Spring Boot, React and Node.js.
-- Developing AI solutions using Python, LLMs, RAG and semantic search.
-- Interested in backend architecture, intelligent systems and software engineering.
-
 ## Technology stack
 
 <div align="center">
@@ -50,21 +44,23 @@ AI & Full-Stack Developer with a Bachelor's degree in Computer Science (Software
 <img width="48%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nebrasgharby&layout=compact&theme=nord&hide_border=true"/>
 </div>
 
-## Contribution activity
+## Contribution dashboard
 
-[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=nebrasgharby&bg_color=2e3440&color=eceff4&line=88c0d0&point=a3be8c&hide_border=true)](https://github.com/nebrasgharby)
+<div align="center">
 
-## Contribution snake
+<img width="100%" src="./assets/activity-header.svg" alt="Contribution activity"/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nebrasgharby/nebrasgharby/output/snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nebrasgharby/nebrasgharby/output/snake.svg"/>
-  <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/nebrasgharby/nebrasgharby/output/snake.svg"/>
-</picture>
+[View live contribution activity on GitHub](https://github.com/nebrasgharby#year-list-container)
 
-## 3D contribution calendar
+<img width="100%" src="./assets/snake-header.svg" alt="Contribution snake"/>
 
-![3D contribution calendar](https://raw.githubusercontent.com/nebrasgharby/nebrasgharby/main/profile-3d-contrib/profile-night-view.svg)
+[View snake animation and generation status](https://github.com/nebrasgharby/nebrasgharby/actions/workflows/snake.yml)
+
+<img width="100%" src="./assets/calendar-header.svg" alt="3D contribution calendar"/>
+
+[View 3D calendar generation status](https://github.com/nebrasgharby/nebrasgharby/actions/workflows/profile-3d.yml)
+
+</div>
 
 ## Featured projects
 
