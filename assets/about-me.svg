@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300" role="img" aria-label="Developer profile terminal">
+<rect x="1" y="1" width="818" height="298" rx="14" fill="#2e3440" stroke="#4c566a" stroke-width="2"/>
+<path d="M15 1H805Q819 1 819 15V42H1V15Q1 1 15 1" fill="#3b4252"/>
+<circle cx="23" cy="21" r="5" fill="#bf616a"/><circle cx="41" cy="21" r="5" fill="#ebcb8b"/><circle cx="59" cy="21" r="5" fill="#a3be8c"/>
+<g font-family="monospace" font-size="15" fill="#eceff4">
+<text x="410" y="26" text-anchor="middle" fill="#d8dee9">nebras@dev ~ / about</text>
+<text x="25" y="74" fill="#a3be8c">$ whoami</text>
+<text x="25" y="101" font-size="20" font-weight="bold" fill="#88c0d0">Mohamed Nebras Gharbi</text>
+<text x="25" y="126" fill="#d8dee9">AI &amp; Full-Stack Developer</text>
+<text x="25" y="163"><tspan fill="#81a1c1">education </tspan><tspan fill="#eceff4">:</tspan><tspan fill="#a3be8c"> ISSAT Sousse | Software Engineering</tspan></text>
+<text x="25" y="188"><tspan fill="#81a1c1">backend   </tspan><tspan>:</tspan><tspan fill="#a3be8c"> Java, Spring Boot, Node.js, FastAPI</tspan></text>
+<text x="25" y="213"><tspan fill="#81a1c1">frontend  </tspan><tspan>:</tspan><tspan fill="#a3be8c"> React, React Native</tspan></text>
+<text x="25" y="238"><tspan fill="#81a1c1">ai        </tspan><tspan>:</tspan><tspan fill="#a3be8c"> Python, LLMs, RAG, Semantic Search</tspan></text>
+<text x="25" y="275" fill="#88c0d0">$</text><rect x="43" y="261" width="9" height="17" fill="#88c0d0"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="1.2s" repeatCount="indefinite"/></rect>
+</g></svg>
