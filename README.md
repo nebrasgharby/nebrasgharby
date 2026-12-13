@@ -8,6 +8,12 @@
 
 ## About me
 
+<div align="center">
+  <img width="100%" src="./assets/about-me.svg" alt="Developer terminal: Mohamed Nebras Gharbi, AI and Full-Stack Developer, ISSAT Sousse, Java, Spring Boot, React, Python and RAG"/>
+
+  <img alt="Full-stack" src="https://img.shields.io/badge/Full--Stack-5E81AC?style=for-the-badge&logo=react&logoColor=ECEFF4"/> <img alt="AI Engineering" src="https://img.shields.io/badge/AI_Engineering-3B4252?style=for-the-badge&logo=python&logoColor=88C0D0"/> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-4C566A?style=for-the-badge&logo=springboot&logoColor=A3BE8C"/>
+</div>
+
 AI & Full-Stack Developer with a Bachelor's degree in Computer Science (Software Engineering), currently pursuing an Engineering program at ISSAT Sousse.
 
 - Building secure full-stack applications with Java, Spring Boot, React and Node.js.
