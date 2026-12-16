@@ -77,13 +77,18 @@ Work-in-progress platform for AI-powered knowledge management and workflow autom
 
 ---
 
-## $ git log --graph
+## $ cat engineering-philosophy.md
+
+```text
+01  Design for reliability.
+02  Keep architecture simple and maintainable.
+03  Build AI systems grounded in real data.
+04  Learn continuously. Ship with purpose.
+```
 
 <div align="center">
 
-<img width="100%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=nebrasgharby&amp;bg_color=0d1117&amp;color=8b949e&amp;line=58a6ff&amp;point=3fb950&amp;area=true&amp;area_color=164e63&amp;hide_border=true&amp;hide_title=true"/>
-
-[![Contribution history](https://img.shields.io/badge/Contribution_history-0d1117?style=flat-square&logo=github&logoColor=58a6ff)](https://github.com/nebrasgharby#year-list-container)
+**From software architecture to intelligent systems.**
 
 </div>
 
