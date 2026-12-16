@@ -1,49 +1,46 @@
 <div align="center">
 
-<img width="100%" alt="Mohamed Nebras Gharbi" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:164E63&height=180&section=header&text=Mohamed%20Nebras%20Gharbi&fontSize=34&fontColor=F0F6FC&desc=AI%20Engineering%20%2F%20Full-Stack%20Development&descSize=17&descAlignY=72"/>
+<img src="./assets/terminal-hero.svg" width="100%" alt="Nebras Gharbi animated engineering terminal"/>
 
-**Building intelligent systems, reliable APIs and end-to-end applications.**
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=AI+Engineering;Full-Stack+Development;LLMs+%2F+RAG+%2F+Backend+Systems)](https://git.io/typing-svg)
 
-[GitHub](https://github.com/nebrasgharby) · [Repositories](https://github.com/nebrasgharby?tab=repositories)
+![AI Engineering](https://img.shields.io/badge/AI_Engineering-0d1117?style=flat-square&color=58a6ff)
+![Software Development](https://img.shields.io/badge/Software_Development-0d1117?style=flat-square&color=3fb950)
 
 </div>
 
-## 01 / About
+```bash
+$ whoami
+> Mohamed Nebras Gharbi
+> AI & Full-Stack Developer
+> Building intelligent applications and reliable backend systems.
+```
 
-I focus on the intersection of software engineering and artificial intelligence, from backend architecture and full-stack applications to retrieval-augmented generation and AI-powered workflows.
+---
 
-- **AI engineering:** LLM applications, semantic retrieval and RAG.
-- **Software engineering:** APIs, databases and full-stack development.
-- **Current project:** Enterprise AI Knowledge & Automation Platform.
-
-## 02 / Engineering stack
+```bash
+$ skills --list
+> Languages       : Python, Java, JavaScript
+> Backend         : FastAPI, Spring Boot, Node.js, GraphQL
+> Frontend        : React, React Native
+> Infrastructure  : PostgreSQL, Redis, Docker, Git
+> AI              : LLMs, RAG, LangChain, Qdrant, Pinecone
+```
 
 <div align="center">
-
-**Languages**
-
-<img alt="Python, Java, JavaScript" src="https://skillicons.dev/icons?i=python,java,js&theme=dark"/>
-
-**Backend & frontend**
-
-<img alt="FastAPI, Spring, Node.js, Express, GraphQL, React" src="https://skillicons.dev/icons?i=fastapi,spring,nodejs,express,graphql,react&theme=dark"/>
-
-**Data & infrastructure**
-
-<img alt="PostgreSQL, MongoDB, MySQL, Redis, Docker, Git, Prisma" src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,docker,git,prisma&theme=dark"/>
-
-**AI engineering**
-
-![LLMs](https://img.shields.io/badge/LLMs-164E63?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-164E63?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-164E63?style=for-the-badge)
-![Qdrant](https://img.shields.io/badge/Qdrant-164E63?style=for-the-badge)
-![Pinecone](https://img.shields.io/badge/Pinecone-164E63?style=for-the-badge)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-164E63?style=for-the-badge)
-
+<img src="https://skillicons.dev/icons?i=python,java,js,fastapi,spring,nodejs,react,graphql,postgres,redis,docker,git&perline=6&theme=dark" alt="Engineering technologies"/>
 </div>
 
-## 03 / Selected projects
+---
+
+```bash
+$ cat current-focus.txt
+> Enterprise AI Knowledge & Automation Platform
+> Retrieval-augmented generation | API architecture | AI workflows
+```
+
+## $ ls projects
+
 
 
 ### Intelligent Emergency Medical Management Platform
@@ -77,11 +74,16 @@ Work-in-progress platform for AI-powered knowledge management and workflow autom
 **Stack:** Python · FastAPI · PostgreSQL · Redis · Qdrant · Docker
 
 
-## 04 / GitHub activity
+
+---
+
+## $ git activity
 
 <div align="center">
+
 <img width="48%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=nebrasgharby&show_icons=true&theme=github_dark&hide_border=true"/>
 <img width="48%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=nebrasgharby&theme=github-dark-blue&hide_border=true"/>
+
 </div>
 
 ### Contribution snake
@@ -99,14 +101,14 @@ Work-in-progress platform for AI-powered knowledge management and workflow autom
   <img width="100%" alt="3D GitHub contribution calendar" src="./profile-3d-contrib/profile-green-animate.svg"/>
 </picture>
 
-[Contribution history](https://github.com/nebrasgharby#year-list-container) · [Snake workflow](https://github.com/nebrasgharby/nebrasgharby/actions/workflows/snake.yml) · [3D calendar workflow](https://github.com/nebrasgharby/nebrasgharby/actions/workflows/profile-3d.yml)
 
 ---
 
 <div align="center">
 
-**Software engineering × Artificial intelligence**
+[![Repositories](https://img.shields.io/badge/Explore_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/nebrasgharby?tab=repositories)
+![Profile views](https://komarev.com/ghpvc/?username=nebrasgharby&color=58a6ff&style=flat-square)
 
-<img alt="Profile views" src="https://komarev.com/ghpvc/?username=nebrasgharby&color=0891b2&style=flat-square"/>
+`$ exit 0`
 
 </div>
