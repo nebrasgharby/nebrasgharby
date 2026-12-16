@@ -1,68 +1,37 @@
 <div align="center">
-<img width="100%" alt="Mohamed Nebras Gharbi" src="https://capsule-render.vercel.app/api?type=waving&color=0:2E3440,50:5E81AC,100:88C0D0&height=220&section=header&text=Mohamed%20Nebras%20Gharbi&fontSize=35&fontColor=ECEFF4&animation=fadeIn&fontAlignY=35"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=88C0D0&center=true&vCenter=true&width=650&lines=AI+%26+Full-Stack+Developer;Java+%7C+Spring+Boot+%7C+React;LLMs+%7C+RAG+%7C+Python;Building+Intelligent+Systems)](https://git.io/typing-svg)
+<img width="100%" alt="Mohamed Nebras Gharbi" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:164E63&height=180&section=header&text=Mohamed%20Nebras%20Gharbi&fontSize=34&fontColor=F0F6FC&desc=AI%20Engineering%20%2F%20Full-Stack%20Development&descSize=17&descAlignY=72"/>
 
-![Profile views](https://komarev.com/ghpvc/?username=nebrasgharby&color=5e81ac&style=flat-square)
+**Building intelligent systems, reliable APIs and end-to-end applications.**
+
+[GitHub](https://github.com/nebrasgharby) · [Repositories](https://github.com/nebrasgharby?tab=repositories)
+
 </div>
 
-## About me
+## 01 / About
+
+I focus on the intersection of software engineering and artificial intelligence, from backend architecture and full-stack applications to retrieval-augmented generation and AI-powered workflows.
+
+- **AI engineering:** LLM applications, semantic retrieval and RAG.
+- **Software engineering:** APIs, databases and full-stack development.
+- **Current project:** Enterprise AI Knowledge & Automation Platform.
+
+## 02 / Engineering stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| Languages | Java · Python · JavaScript |
+| Backend | Spring Boot · FastAPI · Node.js · Express · GraphQL |
+| Frontend | React · React Native |
+| Data & infrastructure | PostgreSQL · MongoDB · MySQL · Redis · Qdrant · Docker · Git |
+| AI & ML | LangChain · LLMs · RAG · Pinecone · Scikit-learn · Pandas |
 
 <div align="center">
-  <img width="100%" src="./assets/about-me.svg" alt="Developer terminal: Mohamed Nebras Gharbi, AI and Full-Stack Developer, ISSAT Sousse, Java, Spring Boot, React, Python and RAG"/>
-
-  <img alt="Full-stack" src="https://img.shields.io/badge/Full--Stack-5E81AC?style=for-the-badge&logo=react&logoColor=ECEFF4"/> <img alt="AI Engineering" src="https://img.shields.io/badge/AI_Engineering-3B4252?style=for-the-badge&logo=python&logoColor=88C0D0"/> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-4C566A?style=for-the-badge&logo=springboot&logoColor=A3BE8C"/>
+<img alt="Technology icons" src="https://skillicons.dev/icons?i=python,java,spring,fastapi,react,nodejs,postgres,redis,docker,git&perline=10&theme=dark"/>
 </div>
 
-## Technology stack
+## 03 / Selected projects
 
-<div align="center">
-
-**Languages**
-
-<img alt="Languages" src="https://skillicons.dev/icons?i=java,python,js&theme=dark"/>
-
-**Full-stack development**
-
-<img alt="Frameworks" src="https://skillicons.dev/icons?i=spring,react,nodejs,express,fastapi,graphql&theme=dark"/>
-
-**Databases & tools**
-
-<img alt="Databases and tools" src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,docker,git,github,prisma&theme=dark"/>
-
-**AI & machine learning**
-
-<img alt="AI and machine learning" src="https://img.shields.io/badge/LangChain-3B4252?style=for-the-badge"/> <img alt="RAG" src="https://img.shields.io/badge/RAG-5E81AC?style=for-the-badge"/> <img alt="LLMs" src="https://img.shields.io/badge/LLMs-4C566A?style=for-the-badge"/> <img alt="Pinecone" src="https://img.shields.io/badge/Pinecone-3B4252?style=for-the-badge"/> <img alt="Scikit-learn" src="https://img.shields.io/badge/scikit--learn-5E81AC?style=for-the-badge&logo=scikitlearn&logoColor=white"/> <img alt="Pandas" src="https://img.shields.io/badge/Pandas-4C566A?style=for-the-badge&logo=pandas&logoColor=white"/>
-
-</div>
-
-## GitHub analytics
-
-<div align="center">
-<img width="48%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=nebrasgharby&show_icons=true&theme=nord&hide_border=true"/>
-<img width="48%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=nebrasgharby&theme=nord&hide_border=true"/>
-<img width="48%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nebrasgharby&layout=compact&theme=nord&hide_border=true"/>
-</div>
-
-## Contribution dashboard
-
-<div align="center">
-
-<img width="100%" src="./assets/activity-header.svg" alt="Contribution activity"/>
-
-[View live contribution activity on GitHub](https://github.com/nebrasgharby#year-list-container)
-
-<img width="100%" src="./assets/snake-header.svg" alt="Contribution snake"/>
-
-[View snake animation and generation status](https://github.com/nebrasgharby/nebrasgharby/actions/workflows/snake.yml)
-
-<img width="100%" src="./assets/calendar-header.svg" alt="3D contribution calendar"/>
-
-[View 3D calendar generation status](https://github.com/nebrasgharby/nebrasgharby/actions/workflows/profile-3d.yml)
-
-</div>
-
-## Featured projects
 
 ### Intelligent Emergency Medical Management Platform
 
@@ -94,8 +63,22 @@ Work-in-progress platform for AI-powered knowledge management and workflow autom
 
 **Stack:** Python · FastAPI · PostgreSQL · Redis · Qdrant · Docker
 
-## Connect
 
-[![GitHub](https://img.shields.io/badge/GitHub-2E3440?style=for-the-badge&logo=github&logoColor=ECEFF4)](https://github.com/nebrasgharby)
+## 04 / GitHub activity
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:2E3440,50:5E81AC,100:88C0D0&height=120&section=footer"/>
+<div align="center">
+<img width="48%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=nebrasgharby&show_icons=true&theme=github_dark&hide_border=true"/>
+<img width="48%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=nebrasgharby&theme=github-dark-blue&hide_border=true"/>
+</div>
+
+[Contribution history](https://github.com/nebrasgharby#year-list-container) · [Snake workflow](https://github.com/nebrasgharby/nebrasgharby/actions/workflows/snake.yml) · [3D calendar workflow](https://github.com/nebrasgharby/nebrasgharby/actions/workflows/profile-3d.yml)
+
+---
+
+<div align="center">
+
+**Software engineering × Artificial intelligence**
+
+<img alt="Profile views" src="https://komarev.com/ghpvc/?username=nebrasgharby&color=0891b2&style=flat-square"/>
+
+</div>
