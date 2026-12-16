@@ -77,29 +77,15 @@ Work-in-progress platform for AI-powered knowledge management and workflow autom
 
 ---
 
-## $ git activity
+## $ git log --graph
 
 <div align="center">
 
-<img width="48%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=nebrasgharby&show_icons=true&theme=github_dark&hide_border=true"/>
-<img width="48%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=nebrasgharby&theme=github-dark-blue&hide_border=true"/>
+<img width="100%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=nebrasgharby&amp;bg_color=0d1117&amp;color=8b949e&amp;line=58a6ff&amp;point=3fb950&amp;area=true&amp;area_color=164e63&amp;hide_border=true&amp;hide_title=true"/>
+
+[![Contribution history](https://img.shields.io/badge/Contribution_history-0d1117?style=flat-square&logo=github&logoColor=58a6ff)](https://github.com/nebrasgharby#year-list-container)
 
 </div>
-
-### Contribution snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nebrasgharby/nebrasgharby/output/snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nebrasgharby/nebrasgharby/output/snake.svg"/>
-  <img width="100%" alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/nebrasgharby/nebrasgharby/output/snake.svg"/>
-</picture>
-
-### 3D contribution calendar
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg"/>
-  <img width="100%" alt="3D GitHub contribution calendar" src="./profile-3d-contrib/profile-green-animate.svg"/>
-</picture>
 
 
 ---
