@@ -18,16 +18,29 @@ I focus on the intersection of software engineering and artificial intelligence,
 
 ## 02 / Engineering stack
 
-| Domain | Technologies |
-| :--- | :--- |
-| Languages | Java · Python · JavaScript |
-| Backend | Spring Boot · FastAPI · Node.js · Express · GraphQL |
-| Frontend | React · React Native |
-| Data & infrastructure | PostgreSQL · MongoDB · MySQL · Redis · Qdrant · Docker · Git |
-| AI & ML | LangChain · LLMs · RAG · Pinecone · Scikit-learn · Pandas |
-
 <div align="center">
-<img alt="Technology icons" src="https://skillicons.dev/icons?i=python,java,spring,fastapi,react,nodejs,postgres,redis,docker,git&perline=10&theme=dark"/>
+
+**Languages**
+
+<img alt="Python, Java, JavaScript" src="https://skillicons.dev/icons?i=python,java,js&theme=dark"/>
+
+**Backend & frontend**
+
+<img alt="FastAPI, Spring, Node.js, Express, GraphQL, React" src="https://skillicons.dev/icons?i=fastapi,spring,nodejs,express,graphql,react&theme=dark"/>
+
+**Data & infrastructure**
+
+<img alt="PostgreSQL, MongoDB, MySQL, Redis, Docker, Git, Prisma" src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,docker,git,prisma&theme=dark"/>
+
+**AI engineering**
+
+![LLMs](https://img.shields.io/badge/LLMs-164E63?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-164E63?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-164E63?style=for-the-badge)
+![Qdrant](https://img.shields.io/badge/Qdrant-164E63?style=for-the-badge)
+![Pinecone](https://img.shields.io/badge/Pinecone-164E63?style=for-the-badge)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-164E63?style=for-the-badge)
+
 </div>
 
 ## 03 / Selected projects
@@ -70,6 +83,21 @@ Work-in-progress platform for AI-powered knowledge management and workflow autom
 <img width="48%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=nebrasgharby&show_icons=true&theme=github_dark&hide_border=true"/>
 <img width="48%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=nebrasgharby&theme=github-dark-blue&hide_border=true"/>
 </div>
+
+### Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nebrasgharby/nebrasgharby/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nebrasgharby/nebrasgharby/output/snake.svg"/>
+  <img width="100%" alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/nebrasgharby/nebrasgharby/output/snake.svg"/>
+</picture>
+
+### 3D contribution calendar
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg"/>
+  <img width="100%" alt="3D GitHub contribution calendar" src="./profile-3d-contrib/profile-green-animate.svg"/>
+</picture>
 
 [Contribution history](https://github.com/nebrasgharby#year-list-container) · [Snake workflow](https://github.com/nebrasgharby/nebrasgharby/actions/workflows/snake.yml) · [3D calendar workflow](https://github.com/nebrasgharby/nebrasgharby/actions/workflows/profile-3d.yml)
 
